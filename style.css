@@ -1,0 +1,117 @@
+/* Reset Margin dan Padding */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header Section */
+.header {
+    background-color: #add8e6;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #888;
+}
+
+.header img {
+    float: left;
+    width: 80px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* Container untuk Sidebar dan Konten */
+.main-container {
+    display: flex;
+    min-height: 400px;
+}
+
+/* Sidebar Menu */
+.sidebar {
+    width: 250px;
+    background-color: white;
+    border-right: 2px solid #888;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.menu-box {
+    background-color: #d11a2a;
+    margin: 10px;
+    padding: 10px;
+    color: white;
+}
+
+.menu-box a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 5px;
+    font-size: 14px;
+    border-bottom: 1px solid #fff;
+}
+
+/* Content Area */
+.content {
+    flex-grow: 1;
+    padding: 30px;
+    background-color: #f9f9f9;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.form-group label {
+    width: 100px;
+}
+
+.form-group input, .form-group textarea {
+    width: 300px;
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+.btn-submit {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    width: 400px;
+    cursor: pointer;
+    margin-left: 100px;
+}
+
+/* Footer Section */
+.footer {
+    background-color: #add8e6;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    border-top: 2px solid #888;
+}
+
+/* Table Styling for Jadwal */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.bg-grey { background-color: #e0e0e0; }
+.bg-pink { background-color: #ffc0cb; }
+.bg-green { background-color: #98fb98; }
+.bg-blue { background-color: #ccccff; }
+.bg-yellow { background-color: #fffacd; }
